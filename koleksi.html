@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Koleksi Arsip - CyberLib</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <a href="index.html">Beranda</a>
+        <a href="koleksi.html">Koleksi </a>
+        <a href="daftar.html">Gabung Member</a>
+    </nav>
+
+    <main class="container archive-page">
+        <header class="archive-header">
+            <h1>Terminal Arsip CyberLib</h1>
+            <p class="subtitle">Cari modul, kode sumber lawas, dokumen digital, atau catatan underground yang sudah dikumpulin di sini.</p>
+        </header>
+
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="search-input" 
+                placeholder="Masukkan ID, judul, atau kata kunci (contoh: python-1995, crypto101)..."
+                autocomplete="off">
+            <button id="search-btn">CARI </button>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="archive-table">
+                <thead>
+                    <tr>
+                        <th>ID Arsip</th>
+                        <th>Judul </th>
+                        <th>Kategori</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001-A</td>
+                        <td>Dasar Matematika Diskrit untuk Pemrograman</td>
+                        <td>Pendidikan / Matematika</td>
+                        <td class="status ready">READY TO DOWNLOAD</td>
+                    </tr>
+                    <tr>
+                        <td>002-B</td>
+                        <td>Pemrograman </td>
+                        <td>kejuruan</td>
+                        <td class="status encrypted">ENCRYPTED – Butuh Key Member</td>
+                    </tr>
+                    <tr>
+                        <td>003-C</td>
+                        <td>Sejarah </td>
+                        <td>Pendidikan </td>
+                        <td class="status ready">READY TO DOWNLOAD</td>
+                    </tr>
+                   
+                </tbody>
+            </table>
+        </div>
+
+        <p class="note">
+            Beberapa arsip dikunci (encrypted) dan hanya bisa diakses member terdaftar.<br>
+            Gabung dulu di halaman <a href="daftar.html">Gabung Member</a> kalau mau buka koleksi lengkap.
+        </p>
+    </main>
+
+</body>
+</html>

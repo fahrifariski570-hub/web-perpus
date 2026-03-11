@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Member - CyberLib</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-bar gitu deh">
+        <a href="index.html">Home</a>
+        <a href="koleksi.html">Koleksi Arsip</a>
+        <a href="daftar.html">Join Member</a>
+    </nav>
+
+    <div class="container" style="max-width: 700px; margin: 40px auto; padding: 20px; background: #0d0d0d; border: 1px solid #00ffaa33;">
+
+        <h1>Bio-Scan </h1>
+        <p style="color: #aaa; line-height: 1.6;">
+            Mau akses sektor rahasia? Yang encrypted-encrypted itu? Ya isi form ini aja dulu. 
+            Gue bikin simple kok, nggak ribet kayak daftar bank. Cuma buat verif doang, biar tau lo beneran manusia bukan bot crawler wkwk.
+        </p>
+
+        <form action="#" method="post" style="display: flex; flex-direction: column; gap: 18px;">
+            
+            <label for="nama">Nama Lengkap :</label>
+            <input 
+                type="text" 
+                id="nama" 
+                placeholder="contoh: Muhammad Arifin" 
+                required 
+                style="padding: 12px; font-family: monospace; background: #111; color: #0f0; border: 1px solid #333;">
+
+            <label for="sector">Sector Asal :</label>
+            <select id="sector" style="padding: 12px; background: #111; color: #0f0; border: 1px solid #333;">
+                <option>Earth  </option>
+                <option>Moon </option>
+                <option>Mars </option>
+                <option>Lainnya </option>
+            </select>
+
+            <label for="alasan">Alasan mau join? :</label>
+            <textarea 
+                id="alasan" 
+                rows="5" 
+                placeholder="misal: pengen baca kode assembly 1985, atau nyari sejarah BBS indo jaman modem 56k, atau sekedar penasaran aja sih..."
+                style="padding: 12px; font-family: monospace; background: #111; color: #0f0; border: 1px solid #333;"></textarea>
+
+            <button type="submit" style="padding: 15px; background: #00ff9d; color: black; font-weight: bold; border: none; cursor: pointer; margin-top: 10px;">
+                SYNCHRONIZE / KIRIM DATA
+            </button>
+        </form>
+
+        <p style="margin-top: 30px; font-size: 0.9em; color: #888; font-style: italic;">
+            Catatan kecil: Data lo aman kok di sini, nggak jual ke pihak ketiga. 
+            Kalo lo di Jaksel pas hujan deras kayak kemaren, mending isi pas wifi stabil ya biar nggak putus tengah jalan wkwk. 
+            Setelah ini lo bisa langsung buka arsip yang encrypted tadi. Sabar bentar proses verifnya manual dikit.
+        </p>
+
+        <small style="display: block; text-align: center; margin-top: 40px; color: #555;">
+            Last sync: pagi ini jam 8-an WIB, pas lagi ngopi di warung depan
+        </small>
+
+    </div>
+
+</body>
+</html>

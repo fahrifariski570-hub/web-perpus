@@ -1,0 +1,119 @@
+body {
+  background: #0a0b10;
+  color: #e0e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;      /* biar ga pusing baca teks panjang */
+}
+
+nav {
+  background: rgba(0,0,0,0.92);
+  padding: 1rem 0;       /*  lebih fleksibel */
+  text-align: center;
+  border-bottom: 2px solid #00f2ff;
+  position: sticky;
+  top: 0;
+  z-index: 999;          /* kadang 100 ga cukup kalo ada modal */
+}
+
+nav a {
+  color: #00f2ff;
+  text-decoration: none;
+  margin: 0 1.5rem;      /* lebih enak di mobile */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 
+    0 0 7px #00f2ff,
+    0 0 14px #6e00ff;    /* dikecilin dikit biar ga lebay */
+}
+
+/* container utama - agak transparan biar keliatan bg */
+.container {
+  max-width: 920px;      /*lebih pas */
+  margin: 3.5rem auto;
+  padding: 2rem 1.8rem;  /* ga simetris kiri-kanan sengaja */
+  
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(0, 242, 255, 0.18);
+  border-radius: 18px;   
+  
+  box-shadow: 0 4px 25px rgba(0,0,0,0.6);
+}
+
+h1, h2 {
+  color: #00f3ff;        /* sedikit beda biar ga sama persis */
+  text-transform: uppercase;
+  border-left: 5px solid #6c00ff;   /* ungu agak beda */
+  padding-left: 1rem;
+  margin: 2em 0 1.2em;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #6f00ff;   /* sedikit beda warna border */
+  margin: 0 0 1.8rem;
+  display: block;            
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8rem 0;
+}
+
+th {
+  background: #6f00ff;         /* agak beda 
+  color: white;
+  padding: 1rem 1.2rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 0.9rem 1rem;        /* ga persis sama th */
+  border-bottom: 1px solid rgba(0,242,255,0.08);
+}
+
+tr:hover {
+  background: rgba(0, 242, 255, 0.04);   /* lebih soft */
+  transition: background 0.2s ease;
+}
+
+/* form stuff */
+input, select, textarea {
+  width: 100%;
+  padding: 0.85rem;
+  margin: 0.6rem 0 1rem;
+  background: #17172b;
+  border: 1px solid #6a00ff;
+  color: #f0f0f0;
+  border-radius: 6px;
+  font-size: 1.02rem;           /* sedikit lebih besar biar enak diketik */
+}
+
+button {
+  background: linear-gradient(43deg, #00f2ff, #6e00ff); 
+  color: white;
+  border: none;
+  padding: 1rem 2.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.28s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 22px rgba(0, 242, 255, 0.55);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px #00f2ff88;
+}
